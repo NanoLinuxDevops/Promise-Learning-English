@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title_en": "My Morning",
+    "title_he": "הבוקר שלי",
+    "level": "A1",
+    "text": "Every morning I wake up at seven. I open my eyes and look at the sun. The sun is yellow and bright. I get out of bed and walk to the kitchen. I drink a glass of water. Then I eat bread with cheese for breakfast. My mother makes coffee. It smells good. My brother is still sleeping. He is lazy! I brush my teeth and wash my face. I put on my clothes and pick up my bag. I say goodbye to my mother and walk to the bus stop. The bus comes at eight. I ride the bus to school. I like mornings because everything is fresh and new. Good morning, world!",
+    "questions": [
+      { "q": "What time does the narrator wake up?", "q_he": "באיזו שעה המספר מתעורר?", "options": ["Six", "Seven", "Eight", "Nine"], "answer": 1 },
+      { "q": "What does the narrator eat for breakfast?", "q_he": "מה המספר אוכל לארוחת בוקר?", "options": ["Eggs", "Cake", "Bread with cheese", "Fruits"], "answer": 2 },
+      { "q": "Who makes coffee?", "q_he": "מי מכינ/ה קפה?", "options": ["The narrator", "The father", "The mother", "The brother"], "answer": 2 },
+      { "q": "Why is the brother still in bed?", "q_he": "למה האח עדיין במיטה?", "options": ["He is sick", "He is lazy", "He works late", "He is a baby"], "answer": 1 },
+      { "q": "How does the narrator get to school?", "q_he": "איך המספר מגיע לבית הספר?", "options": ["By train", "By car", "On foot", "By bus"], "answer": 3 }
+    ]
+  },
+  {
+    "id": 2,
+    "title_en": "At the Market",
+    "title_he": "בשוק",
+    "level": "A1",
+    "text": "Today is Friday. My grandmother and I go to the market. The market is big and colorful. I can see red apples, yellow bananas, and green vegetables. My grandmother wants to buy bread and milk. I help her carry the bag. We walk slowly because grandmother is old. A man sells fresh fish. The fish looks good. We also buy eggs and cheese. I ask my grandmother for cake. She smiles and says yes. I am happy! The cake is brown with chocolate. We sit on a bench and eat cake together. A little bird comes near us. I give it a small piece of bread. The bird is happy too. We say goodbye to the market and walk home. I love Fridays!",
+    "questions": [
+      { "q": "What day is it?", "q_he": "איזה יום זה?", "options": ["Monday", "Wednesday", "Friday", "Sunday"], "answer": 2 },
+      { "q": "Who goes to the market with the narrator?", "q_he": "מי הולכ/ת לשוק עם המספר?", "options": ["Mother", "Father", "Sister", "Grandmother"], "answer": 3 },
+      { "q": "What color are the apples?", "q_he": "באיזה צבע התפוחים?", "options": ["Green", "Yellow", "Red", "Orange"], "answer": 2 },
+      { "q": "What kind of cake do they buy?", "q_he": "איזה סוג עוגה הם קונים?", "options": ["Vanilla", "Strawberry", "Chocolate", "Lemon"], "answer": 2 },
+      { "q": "What does the narrator give the bird?", "q_he": "מה המספר נותן לציפור?", "options": ["Cake", "Cheese", "A piece of bread", "An apple"], "answer": 2 }
+    ]
+  },
+  {
+    "id": 3,
+    "title_en": "A Day at the Beach",
+    "title_he": "יום בחוף הים",
+    "level": "A1",
+    "text": "It is summer and it is very hot. My family and I go to the beach. My father drives the car. My mother brings food and water. My sister brings a ball. I bring my hat because the sun is strong. The beach is beautiful. The water is blue and the sand is white. I run to the water and jump in. It is cold but nice. My sister and I play with the ball in the water. My father swims far. He is a good swimmer. My mother sits under a big umbrella and reads a book. We eat sandwiches for lunch. After lunch, I build a castle in the sand. My sister helps me. The castle is big and beautiful. In the evening, we watch the sun go down. The sky turns orange and pink. It is a perfect day. I love the beach!",
+    "questions": [
+      { "q": "What season is it?", "q_he": "באיזו עונה מדובר?", "options": ["Winter", "Spring", "Summer", "Autumn"], "answer": 2 },
+      { "q": "Who drives the car?", "q_he": "מי נוהג/ת במכונית?", "options": ["The mother", "The father", "The sister", "The narrator"], "answer": 1 },
+      { "q": "What does the mother do at the beach?", "q_he": "מה האמא עושה בחוף?", "options": ["Swims far", "Plays ball", "Reads a book", "Builds a castle"], "answer": 2 },
+      { "q": "What do they eat for lunch?", "q_he": "מה הם אוכלים לצהריים?", "options": ["Pizza", "Sandwiches", "Cake", "Fish"], "answer": 1 },
+      { "q": "What colors is the sky in the evening?", "q_he": "באילו צבעים השמיים בערב?", "options": ["Blue and white", "Red and purple", "Orange and pink", "Yellow and green"], "answer": 2 }
+    ]
+  }
+]

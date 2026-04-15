@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "topic_en": "To Be (Present)",
+    "topic_he": "הפועל To Be (הווה)",
+    "explanation_he": "הפועל 'to be' הוא אחד הפעלים החשובים ביותר באנגלית. הוא משמש לתיאור מצבים, תכונות וזהות. בהווה יש לו שלוש צורות: am, is, are.",
+    "examples": [
+      { "en": "I am happy.", "he": "אני שמח/ה." },
+      { "en": "She is a teacher.", "he": "היא מורה." },
+      { "en": "They are friends.", "he": "הם חברים." },
+      { "en": "We are at school.", "he": "אנחנו בבית הספר." },
+      { "en": "It is cold today.", "he": "קר היום." }
+    ]
+  },
+  {
+    "id": 2,
+    "topic_en": "Articles (a, an, the)",
+    "topic_he": "מילות יחס (a, an, the)",
+    "explanation_he": "באנגלית יש שלוש מילות הגדרה: 'a' ו-'an' למשהו לא מוגדר, ו-'the' למשהו מוגדר. 'a' בא לפני עיצור, 'an' לפני תנועה. בעברית אין מקבילה ישירה ל-a/an.",
+    "examples": [
+      { "en": "I have a dog.", "he": "יש לי כלב." },
+      { "en": "She eats an apple.", "he": "היא אוכלת תפוח." },
+      { "en": "The cat is sleeping.", "he": "החתול ישן." },
+      { "en": "I see a bird in the sky.", "he": "אני רואה ציפור בשמיים." }
+    ]
+  },
+  {
+    "id": 3,
+    "topic_en": "Present Simple",
+    "topic_he": "הווה פשוט",
+    "explanation_he": "ההווה הפשוט משמש לתיאור פעולות שחוזרות על עצמן, הרגלים ועובדות כלליות. בגוף שלישי יחיד (he/she/it) מוסיפים s או es לפועל.",
+    "examples": [
+      { "en": "I eat breakfast every morning.", "he": "אני אוכל/ת ארוחת בוקר כל בוקר." },
+      { "en": "She speaks English.", "he": "היא מדברת אנגלית." },
+      { "en": "He works in an office.", "he": "הוא עובד במשרד." },
+      { "en": "We like music.", "he": "אנחנו אוהבים מוזיקה." },
+      { "en": "The sun rises in the east.", "he": "השמש זורחת במזרח." }
+    ]
+  },
+  {
+    "id": 4,
+    "topic_en": "Possessive Adjectives",
+    "topic_he": "שמות תואר שייכות",
+    "explanation_he": "שמות תואר שייכות מראים למי שייך משהו: my (שלי), your (שלך), his (שלו), her (שלה), its (שלו/שלה - לחפצים), our (שלנו), their (שלהם). בעברית משתמשים בסיומות שייכות.",
+    "examples": [
+      { "en": "This is my book.", "he": "זה הספר שלי." },
+      { "en": "What is your name?", "he": "מה השם שלך?" },
+      { "en": "His car is blue.", "he": "המכונית שלו כחולה." },
+      { "en": "Her house is big.", "he": "הבית שלה גדול." },
+      { "en": "Our school is near.", "he": "בית הספר שלנו קרוב." }
+    ]
+  },
+  {
+    "id": 5,
+    "topic_en": "Question Words",
+    "topic_he": "מילות שאלה",
+    "explanation_he": "מילות השאלה באנגלית מתחילות ברוב המקרים ב-Wh: What (מה), Where (איפה), When (מתי), Who (מי), Why (למה), How (איך). סדר המילים בשאלה שונה מהעברית.",
+    "examples": [
+      { "en": "What is this?", "he": "מה זה?" },
+      { "en": "Where do you live?", "he": "איפה אתה גר?" },
+      { "en": "When is your birthday?", "he": "מתי יום ההולדת שלך?" },
+      { "en": "Who is your teacher?", "he": "מי המורה שלך?" },
+      { "en": "Why are you late?", "he": "למה אתה מאחר?" },
+      { "en": "How are you?", "he": "מה שלומך?" }
+    ]
+  }
+]

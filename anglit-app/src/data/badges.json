@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "name_en": "First Steps",
+    "name_he": "צעדים ראשונים",
+    "icon": "🌱",
+    "requirement_type": "words",
+    "requirement_value": 1,
+    "description_en": "Learn your first word",
+    "description_he": "למדו את המילה הראשונה שלכם"
+  },
+  {
+    "id": 2,
+    "name_en": "Word Collector",
+    "name_he": "אספן מילים",
+    "icon": "📚",
+    "requirement_type": "words",
+    "requirement_value": 10,
+    "description_en": "Learn 10 words",
+    "description_he": "למדו 10 מילים"
+  },
+  {
+    "id": 3,
+    "name_en": "Vocabulary Master",
+    "name_he": "מאסטר אוצר מילים",
+    "icon": "🏆",
+    "requirement_type": "words",
+    "requirement_value": 50,
+    "description_en": "Learn 50 words",
+    "description_he": "למדו 50 מילים"
+  },
+  {
+    "id": 4,
+    "name_en": "Word Champion",
+    "name_he": "אלוף המילים",
+    "icon": "👑",
+    "requirement_type": "words",
+    "requirement_value": 100,
+    "description_en": "Learn all 100 words",
+    "description_he": "למדו את כל 100 המילים"
+  },
+  {
+    "id": 5,
+    "name_en": "On Fire",
+    "name_he": "בוער",
+    "icon": "🔥",
+    "requirement_type": "streak",
+    "requirement_value": 3,
+    "description_en": "Maintain a 3-day streak",
+    "description_he": "שמרו על רצף של 3 ימים"
+  },
+  {
+    "id": 6,
+    "name_en": "Week Warrior",
+    "name_he": "לוחם השבוע",
+    "icon": "⚡",
+    "requirement_type": "streak",
+    "requirement_value": 7,
+    "description_en": "Maintain a 7-day streak",
+    "description_he": "שמרו על רצף של 7 ימים"
+  },
+  {
+    "id": 7,
+    "name_en": "Getting Started",
+    "name_he": "מתחילים",
+    "icon": "📖",
+    "requirement_type": "lessons",
+    "requirement_value": 1,
+    "description_en": "Complete your first lesson",
+    "description_he": "סיימו את השיעור הראשון"
+  },
+  {
+    "id": 8,
+    "name_en": "Halfway There",
+    "name_he": "באמצע הדרך",
+    "icon": "🎯",
+    "requirement_type": "lessons",
+    "requirement_value": 5,
+    "description_en": "Complete 5 lessons",
+    "description_he": "סיימו 5 שיעורים"
+  },
+  {
+    "id": 9,
+    "name_en": "Perfect Score",
+    "name_he": "ציון מושלם",
+    "icon": "💯",
+    "requirement_type": "perfect",
+    "requirement_value": 1,
+    "description_en": "Get a perfect score on any game",
+    "description_he": "קבלו ציון מושלם במשחק כלשהו"
+  },
+  {
+    "id": 10,
+    "name_en": "XP Hunter",
+    "name_he": "צייד נקודות",
+    "icon": "💎",
+    "requirement_type": "xp",
+    "requirement_value": 1000,
+    "description_en": "Earn 1,000 XP total",
+    "description_he": "צברו 1,000 נקודות ניסיון"
+  },
+  {
+    "id": 11,
+    "name_en": "Game Explorer",
+    "name_he": "חוקר משחקים",
+    "icon": "🎮",
+    "requirement_type": "games",
+    "requirement_value": 7,
+    "description_en": "Try all 7 game types",
+    "description_he": "נסו את כל 7 סוגי המשחקים"
+  }
+]
